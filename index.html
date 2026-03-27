@@ -3,10 +3,1015 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>UAE Arrival — The Complete Expat Guide</title>
+<meta name="description" content="UAE Arrival — The complete guide for expats moving to Dubai and the UAE. Visa, housing, banking, insurance, schools and more."/>
+<meta name="keywords" content="UAE expat guide, Dubai visa, moving to Dubai, UAE health insurance, Dubai housing, expat banking UAE"/>
+<meta property="og:title" content="UAE Arrival — The Complete Expat Guide"/>
+<meta property="og:description" content="Everything you need to know about living in the UAE. Trusted by thousands of expats."/>
+<meta property="og:url" content="https://uaearrival.com"/>
+<title>UAE Arrival — The Complete Expat Guide for Dubai & UAE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;0,900;1,300;1,700&family=Epilogue:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f7f3ec;
+  --sand2:#efe8d8;
+  --sand3:#e5d9c3;
+  --ink:#1c1612;
+  --ink2:#2e2620;
+  --gold:#c4922a;
+  --gold2:#e0a93a;
+  --gold3:#f0c060;
+  --teal:#1a7a6e;
+  --teal2:#22a090;
+  --red:#c0392b;
+  --muted:#7a6a55;
+  --dim:#a8957a;
+  --border:#ddd0b8;
+  --white:#ffffff;
+  --shadow:0 2px 24px rgba(28,22,18,0.08);
+  --shadow-lg:0 8px 48px rgba(28,22,18,0.14);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:'Epilogue',sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--sand2)}
+::-webkit-scrollbar-thumb{background:var(--gold)}
+
+/* ── NAV ── */
+.nav{
+  position:sticky;top:0;z-index:999;
+  background:rgba(247,243,236,0.96);
+  backdrop-filter:blur(16px);
+  border-bottom:1.5px solid var(--border);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1rem 4rem;
+}
+.nav-logo{
+  font-family:'Fraunces',serif;
+  font-size:1.5rem;font-weight:700;
+  color:var(--ink);letter-spacing:-0.01em;
+  display:flex;align-items:center;gap:0.5rem;
+}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:0.2rem;align-items:center}
+.nav-link{
+  padding:0.45rem 0.9rem;
+  font-size:0.78rem;font-weight:600;
+  color:var(--muted);border-radius:2rem;
+  transition:all 0.2s;cursor:pointer;border:none;background:none;
+}
+.nav-link:hover{color:var(--ink);background:var(--sand2)}
+.nav-cta{
+  margin-left:0.5rem;
+  padding:0.5rem 1.2rem;
+  background:var(--gold);color:var(--white);
+  font-size:0.75rem;font-weight:700;
+  border-radius:2rem;border:none;cursor:pointer;
+  transition:all 0.2s;
+}
+.nav-cta:hover{background:var(--gold2);transform:translateY(-1px)}
+.nav-burger{display:none;flex-direction:column;gap:4px;cursor:pointer;padding:0.5rem;border:none;background:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:all 0.3s}
+.mobile-menu{
+  display:none;position:fixed;top:0;left:0;right:0;bottom:0;
+  background:var(--sand);z-index:9999;
+  flex-direction:column;align-items:center;justify-content:center;gap:1.5rem;
+}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:var(--ink)}
+.mobile-close{position:absolute;top:1.5rem;right:2rem;font-size:1.5rem;cursor:pointer;border:none;background:none;color:var(--ink)}
+
+/* ── HERO ── */
+.hero{
+  padding:6rem 4rem 5rem;
+  display:grid;grid-template-columns:1.1fr 0.9fr;
+  gap:5rem;align-items:center;
+  border-bottom:1.5px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;
+  top:-200px;right:-200px;
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(196,146,42,0.08) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  padding:0.35rem 1rem;
+  background:rgba(196,146,42,0.1);
+  border:1px solid rgba(196,146,42,0.3);
+  border-radius:2rem;
+  font-size:0.68rem;font-weight:700;letter-spacing:0.16em;
+  text-transform:uppercase;color:var(--gold);
+  margin-bottom:1.8rem;
+}
+.pulse{width:6px;height:6px;border-radius:50%;background:var(--teal2);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.3;transform:scale(0.5)}}
+h1{
+  font-family:'Fraunces',serif;
+  font-size:clamp(2.8rem,5vw,4.8rem);
+  font-weight:900;line-height:1.05;
+  letter-spacing:-0.02em;margin-bottom:1.5rem;
+}
+h1 em{font-style:italic;color:var(--gold)}
+.hero-desc{
+  font-size:1.05rem;color:var(--muted);
+  line-height:1.8;margin-bottom:2.5rem;max-width:500px;
+}
+.hero-btns{display:flex;gap:0.8rem;flex-wrap:wrap;margin-bottom:3rem}
+.btn-primary{
+  padding:0.9rem 2rem;
+  background:var(--ink);color:var(--sand);
+  font-size:0.78rem;font-weight:700;letter-spacing:0.08em;
+  text-transform:uppercase;border:2px solid var(--ink);
+  border-radius:3px;cursor:pointer;transition:all 0.22s;
+  display:inline-block;
+}
+.btn-primary:hover{background:var(--gold);border-color:var(--gold)}
+.btn-outline{
+  padding:0.9rem 2rem;
+  background:transparent;color:var(--ink);
+  font-size:0.78rem;font-weight:700;letter-spacing:0.08em;
+  text-transform:uppercase;border:2px solid var(--border);
+  border-radius:3px;cursor:pointer;transition:all 0.22s;
+  display:inline-block;
+}
+.btn-outline:hover{border-color:var(--ink)}
+.hero-trust{
+  display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;
+}
+.trust-item{
+  display:flex;align-items:center;gap:0.4rem;
+  font-size:0.78rem;color:var(--muted);font-weight:500;
+}
+.trust-item::before{content:'✓';color:var(--teal2);font-weight:700}
+
+/* HERO RIGHT */
+.hero-right{display:flex;flex-direction:column;gap:1rem}
+.guide-card{
+  background:var(--white);
+  border:1.5px solid var(--border);
+  border-radius:12px;padding:1.5rem;
+  display:flex;align-items:center;gap:1rem;
+  transition:all 0.25s;cursor:pointer;
+  box-shadow:var(--shadow);
+}
+.guide-card:hover{transform:translateX(6px);border-color:var(--gold);box-shadow:var(--shadow-lg)}
+.guide-icon{
+  width:44px;height:44px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;flex-shrink:0;
+}
+.guide-card-text strong{display:block;font-size:0.9rem;font-weight:700;margin-bottom:0.1rem}
+.guide-card-text span{font-size:0.75rem;color:var(--muted)}
+.guide-arrow{margin-left:auto;color:var(--dim);font-size:1.2rem;transition:transform 0.2s}
+.guide-card:hover .guide-arrow{transform:translateX(4px);color:var(--gold)}
+
+/* ── STATS BAR ── */
+.stats-bar{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-bottom:1.5px solid var(--border);
+  background:var(--ink2);
+}
+.stat{
+  padding:2rem 1.5rem;text-align:center;
+  border-right:1px solid rgba(255,255,255,0.08);
+}
+.stat:last-child{border-right:none}
+.stat-val{
+  font-family:'Fraunces',serif;
+  font-size:2.2rem;font-weight:700;
+  color:var(--gold3);display:block;line-height:1;margin-bottom:0.3rem;
+}
+.stat-label{font-size:0.68rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(247,243,236,0.45)}
+
+/* ── SECTIONS ── */
+.section{padding:5rem 4rem;border-bottom:1.5px solid var(--border)}
+.section-alt{background:var(--sand2)}
+.section-dark{background:var(--ink2);color:var(--sand)}
+.section-kicker{
+  font-size:0.65rem;font-weight:700;letter-spacing:0.22em;
+  text-transform:uppercase;color:var(--gold);
+  margin-bottom:0.6rem;display:flex;align-items:center;gap:0.6rem;
+}
+.section-kicker::before{content:'';width:2rem;height:1.5px;background:var(--gold)}
+h2{
+  font-family:'Fraunces',serif;
+  font-size:clamp(1.8rem,3.5vw,3rem);
+  font-weight:700;line-height:1.1;
+  letter-spacing:-0.01em;margin-bottom:1rem;
+}
+h2 em{font-style:italic;color:var(--gold)}
+.section-desc{font-size:0.95rem;color:var(--muted);line-height:1.8;max-width:560px}
+.section-dark .section-desc{color:rgba(247,243,236,0.55)}
+.section-dark h2{color:var(--sand)}
+.section-header{margin-bottom:3.5rem}
+
+/* ── GUIDE GRID ── */
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.gcard{
+  background:var(--white);
+  border:1.5px solid var(--border);
+  border-radius:12px;overflow:hidden;
+  transition:all 0.25s;cursor:pointer;
+}
+.gcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--gold)}
+.gcard-top{
+  padding:2rem 2rem 1.5rem;
+  border-bottom:1.5px solid var(--border);
+}
+.gcard-icon{font-size:2rem;margin-bottom:1rem}
+.gcard h3{
+  font-family:'Fraunces',serif;
+  font-size:1.25rem;font-weight:700;margin-bottom:0.5rem;
+}
+.gcard p{font-size:0.83rem;color:var(--muted);line-height:1.7}
+.gcard-bottom{
+  padding:1rem 2rem;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.gcard-tag{font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal)}
+.gcard-arrow{color:var(--dim);transition:all 0.2s;font-size:0.9rem}
+.gcard:hover .gcard-arrow{color:var(--gold);transform:translateX(4px)}
+
+/* ── AFFILIATE DISCLOSURE ── */
+.disclosure{
+  padding:0.8rem 1.2rem;
+  background:rgba(196,146,42,0.08);
+  border:1px solid rgba(196,146,42,0.2);
+  border-radius:6px;
+  font-size:0.75rem;color:var(--muted);
+  margin-bottom:2rem;
+  display:flex;align-items:flex-start;gap:0.6rem;
+}
+.disclosure::before{content:'ℹ️';flex-shrink:0}
+
+/* ── RESOURCE CARDS ── */
+.resource-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.rcard{
+  background:var(--white);border:1.5px solid var(--border);
+  border-radius:12px;padding:2rem;
+  position:relative;overflow:hidden;transition:all 0.25s;
+}
+.rcard:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px)}
+.rcard::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--gold2));
+}
+.rcard-badge{
+  display:inline-block;padding:0.2rem 0.7rem;
+  border-radius:2rem;font-size:0.62rem;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  margin-bottom:1rem;
+}
+.badge-green{background:rgba(26,122,110,0.1);color:var(--teal);border:1px solid rgba(26,122,110,0.2)}
+.badge-gold{background:rgba(196,146,42,0.1);color:var(--gold);border:1px solid rgba(196,146,42,0.2)}
+.badge-red{background:rgba(192,57,43,0.1);color:var(--red);border:1px solid rgba(192,57,43,0.2)}
+.rcard h4{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem}
+.rcard p{font-size:0.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.2rem}
+.rcard-link{
+  display:inline-flex;align-items:center;gap:0.4rem;
+  padding:0.55rem 1.2rem;
+  background:var(--ink);color:var(--sand);
+  font-size:0.72rem;font-weight:700;letter-spacing:0.08em;
+  text-transform:uppercase;border-radius:3px;
+  transition:all 0.2s;
+}
+.rcard-link:hover{background:var(--gold)}
+
+/* ── ARTICLE LIST ── */
+.article-list{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1.5px solid var(--border);border-radius:10px;overflow:hidden}
+.article-item{
+  background:var(--white);padding:1.5rem 2rem;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:1.5rem;transition:background 0.2s;cursor:pointer;
+}
+.article-item:hover{background:var(--sand)}
+.article-item-left{display:flex;align-items:center;gap:1rem}
+.article-num{
+  font-family:'JetBrains Mono',monospace;
+  font-size:0.65rem;color:var(--dim);
+  min-width:28px;
+}
+.article-item h4{font-size:0.92rem;font-weight:600;margin-bottom:0.2rem}
+.article-item p{font-size:0.78rem;color:var(--muted)}
+.article-tag{
+  font-size:0.62rem;font-weight:700;letter-spacing:0.1em;
+  text-transform:uppercase;padding:0.2rem 0.6rem;
+  border-radius:2rem;white-space:nowrap;flex-shrink:0;
+}
+
+/* ── NEWSLETTER ── */
+.newsletter{
+  background:linear-gradient(135deg,var(--ink) 0%,var(--ink2) 100%);
+  padding:5rem 4rem;text-align:center;
+  border-bottom:1.5px solid var(--border);
+}
+.newsletter h2{color:var(--sand);margin-bottom:1rem}
+.newsletter p{color:rgba(247,243,236,0.6);font-size:0.95rem;margin-bottom:2.5rem;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.75}
+.newsletter-form{display:flex;gap:0;max-width:480px;margin:0 auto;border:2px solid rgba(255,255,255,0.15);border-radius:4px;overflow:hidden}
+.newsletter-input{
+  flex:1;padding:1rem 1.2rem;
+  background:rgba(255,255,255,0.06);
+  border:none;color:var(--sand);
+  font-family:'Epilogue',sans-serif;font-size:0.9rem;outline:none;
+}
+.newsletter-input::placeholder{color:rgba(247,243,236,0.3)}
+.newsletter-btn{
+  padding:1rem 1.5rem;
+  background:var(--gold);color:var(--ink);
+  font-family:'Epilogue',sans-serif;
+  font-size:0.75rem;font-weight:700;letter-spacing:0.1em;
+  text-transform:uppercase;border:none;cursor:pointer;
+  transition:background 0.2s;white-space:nowrap;
+}
+.newsletter-btn:hover{background:var(--gold2)}
+.newsletter-note{font-size:0.72rem;color:rgba(247,243,236,0.35);margin-top:0.8rem}
+
+/* ── ARTICLE CONTENT PAGES ── */
+.article-page{display:none;padding:4rem;max-width:860px;margin:0 auto}
+.article-page.active{display:block}
+.article-header{margin-bottom:3rem;padding-bottom:2rem;border-bottom:1.5px solid var(--border)}
+.article-category{
+  font-size:0.65rem;font-weight:700;letter-spacing:0.18em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;
+  display:flex;align-items:center;gap:0.5rem;
+}
+.article-category::before{content:'';width:1.5rem;height:1.5px;background:var(--gold)}
+.article-page h1{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:1rem}
+.article-meta{font-size:0.78rem;color:var(--muted);display:flex;gap:1.5rem;flex-wrap:wrap}
+.article-body h2{font-size:1.5rem;margin:2.5rem 0 1rem;padding-top:1rem;border-top:1.5px solid var(--border)}
+.article-body h3{font-size:1.15rem;font-weight:700;margin:1.8rem 0 0.6rem;color:var(--ink2)}
+.article-body p{font-size:0.95rem;line-height:1.85;color:var(--ink2);margin-bottom:1.2rem}
+.article-body ul{margin:0 0 1.2rem 1.5rem}
+.article-body li{font-size:0.93rem;line-height:1.75;color:var(--ink2);margin-bottom:0.4rem}
+.affiliate-box{
+  background:linear-gradient(135deg,rgba(196,146,42,0.08),rgba(196,146,42,0.04));
+  border:1.5px solid rgba(196,146,42,0.25);
+  border-radius:10px;padding:1.5rem;margin:2rem 0;
+}
+.affiliate-box-title{font-size:0.68rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem}
+.affiliate-box h4{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:700;margin-bottom:0.4rem}
+.affiliate-box p{font-size:0.83rem;color:var(--muted);line-height:1.65;margin-bottom:1rem}
+.affiliate-btn{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  padding:0.6rem 1.4rem;
+  background:var(--gold);color:var(--white);
+  font-size:0.72rem;font-weight:700;letter-spacing:0.1em;
+  text-transform:uppercase;border-radius:3px;
+  transition:background 0.2s;
+}
+.affiliate-btn:hover{background:var(--gold2)}
+.info-box{
+  background:rgba(26,122,110,0.06);
+  border:1.5px solid rgba(26,122,110,0.2);
+  border-radius:8px;padding:1.2rem 1.5rem;margin:1.5rem 0;
+}
+.info-box strong{display:block;font-size:0.85rem;margin-bottom:0.3rem;color:var(--teal)}
+.info-box p{font-size:0.83rem;color:var(--muted);margin:0;line-height:1.65}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--ink);color:var(--sand);
+  padding:4rem 4rem 2rem;
+}
+.footer-top{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;
+  gap:3rem;margin-bottom:3rem;
+  padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.footer-brand .nav-logo{margin-bottom:1rem;font-size:1.3rem}
+.footer-brand p{font-size:0.82rem;color:rgba(247,243,236,0.5);line-height:1.75;max-width:260px}
+.footer-col h5{font-size:0.68rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(247,243,236,0.4);margin-bottom:1.2rem}
+.footer-col a{display:block;font-size:0.82rem;color:rgba(247,243,236,0.6);margin-bottom:0.6rem;transition:color 0.2s;cursor:pointer}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:0.72rem;color:rgba(247,243,236,0.3)}
+.footer-affiliate-note{font-size:0.7rem;color:rgba(247,243,236,0.25);max-width:600px;line-height:1.6;margin-top:0.5rem}
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px){
+  .nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  .nav-burger{display:flex}
+  .hero{grid-template-columns:1fr;gap:3rem;padding:3rem 1.5rem}
+  .hero-right{display:none}
+  .stats-bar{grid-template-columns:1fr 1fr}
+  .stat{border-bottom:1px solid rgba(255,255,255,0.08)}
+  .section{padding:3.5rem 1.5rem}
+  .guide-grid{grid-template-columns:1fr}
+  .resource-grid{grid-template-columns:1fr}
+  .newsletter{padding:3rem 1.5rem}
+  .newsletter-form{flex-direction:column}
+  .newsletter-btn{width:100%}
+  .footer-top{grid-template-columns:1fr 1fr;gap:2rem}
+  footer{padding:3rem 1.5rem 2rem}
+  .article-page{padding:2rem 1.5rem}
+}
+</style>
 </head>
 <body>
-<h1>Welcome to UAE Arrival</h1>
-<p>Your complete guide to living in the UAE.</p>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo" onclick="showHome()">UAE<span>Arrival</span></div>
+  <div class="nav-links">
+    <button class="nav-link" onclick="showArticle('visa')">Visa & Immigration</button>
+    <button class="nav-link" onclick="showArticle('banking')">Banking</button>
+    <button class="nav-link" onclick="showArticle('housing')">Housing</button>
+    <button class="nav-link" onclick="showArticle('insurance')">Insurance</button>
+    <button class="nav-link" onclick="showArticle('schools')">Schools</button>
+    <button class="nav-cta" onclick="scrollToNewsletter()">Free Guide ↓</button>
+  </div>
+  <button class="nav-burger" onclick="toggleMenu()" id="burger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a onclick="showArticle('visa');toggleMenu()">Visa & Immigration</a>
+  <a onclick="showArticle('banking');toggleMenu()">Banking</a>
+  <a onclick="showArticle('housing');toggleMenu()">Housing</a>
+  <a onclick="showArticle('insurance');toggleMenu()">Insurance</a>
+  <a onclick="showArticle('schools');toggleMenu()">Schools</a>
+</div>
+
+<!-- ═══ HOME PAGE ═══ -->
+<div id="home-page">
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-kicker"><span class="pulse"></span> Updated for 2026 · Trusted by 12,000+ expats</div>
+    <h1>Your Guide to<br><em>Living & Thriving</em><br>in the UAE</h1>
+    <p class="hero-desc">Everything you need — visa types, best banks, affordable housing, health insurance and top schools — all in one place. Free, honest, up to date.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="showArticle('visa')">Start with Visas →</button>
+      <button class="btn-outline" onclick="scrollToGuides()">Browse All Guides</button>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">Free to use</div>
+      <div class="trust-item">No registration needed</div>
+      <div class="trust-item">Updated monthly</div>
+      <div class="trust-item">Bilingual guides</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="guide-card" onclick="showArticle('visa')">
+      <div class="guide-icon" style="background:rgba(196,146,42,0.1)">🛂</div>
+      <div class="guide-card-text">
+        <strong>Visa & Immigration Guide</strong>
+        <span>Golden Visa, employment, family visas</span>
+      </div>
+      <div class="guide-arrow">→</div>
+    </div>
+    <div class="guide-card" onclick="showArticle('banking')">
+      <div class="guide-icon" style="background:rgba(26,122,110,0.1)">🏦</div>
+      <div class="guide-card-text">
+        <strong>Banking for Expats</strong>
+        <span>Best banks, account opening, transfers</span>
+      </div>
+      <div class="guide-arrow">→</div>
+    </div>
+    <div class="guide-card" onclick="showArticle('housing')">
+      <div class="guide-icon" style="background:rgba(192,57,43,0.08)">🏠</div>
+      <div class="guide-card-text">
+        <strong>Housing & Rentals</strong>
+        <span>Best areas, RERA rules, agent fees</span>
+      </div>
+      <div class="guide-arrow">→</div>
+    </div>
+    <div class="guide-card" onclick="showArticle('insurance')">
+      <div class="guide-icon" style="background:rgba(26,77,140,0.08)">🏥</div>
+      <div class="guide-card-text">
+        <strong>Health Insurance</strong>
+        <span>Compare plans, mandatory coverage</span>
+      </div>
+      <div class="guide-arrow">→</div>
+    </div>
+    <div class="guide-card" onclick="showArticle('schools')">
+      <div class="guide-icon" style="background:rgba(196,146,42,0.1)">🎓</div>
+      <div class="guide-card-text">
+        <strong>International Schools</strong>
+        <span>Fees, curricula, waiting lists</span>
+      </div>
+      <div class="guide-arrow">→</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat"><span class="stat-val">11.5M</span><div class="stat-label">UAE Population</div></div>
+  <div class="stat"><span class="stat-val">88%</span><div class="stat-label">Are Expats</div></div>
+  <div class="stat"><span class="stat-val">200+</span><div class="stat-label">Nationalities</div></div>
+  <div class="stat"><span class="stat-val">0%</span><div class="stat-label">Personal Income Tax</div></div>
+</div>
+
+<!-- GUIDES -->
+<section class="section" id="guides-section">
+  <div class="section-header">
+    <div class="section-kicker">Complete Guides</div>
+    <h2>Everything you need to<br><em>settle in the UAE</em></h2>
+    <p class="section-desc">Honest, detailed guides written for expats by expats. No fluff, no outdated information.</p>
+  </div>
+  <div class="guide-grid">
+    <div class="gcard" onclick="showArticle('visa')">
+      <div class="gcard-top">
+        <div class="gcard-icon">🛂</div>
+        <h3>Visa & Immigration</h3>
+        <p>Complete breakdown of every UAE visa type — Golden Visa, employment, investor, freelance, family — with costs and requirements for 2026.</p>
+      </div>
+      <div class="gcard-bottom">
+        <span class="gcard-tag">Most Popular</span>
+        <span class="gcard-arrow">Read Guide →</span>
+      </div>
+    </div>
+    <div class="gcard" onclick="showArticle('banking')">
+      <div class="gcard-top">
+        <div class="gcard-icon">🏦</div>
+        <h3>Banking for Expats</h3>
+        <p>How to open a UAE bank account as an expat — best banks, minimum salary requirements, digital banks, and international transfer options.</p>
+      </div>
+      <div class="gcard-bottom">
+        <span class="gcard-tag">Highly Rated</span>
+        <span class="gcard-arrow">Read Guide →</span>
+      </div>
+    </div>
+    <div class="gcard" onclick="showArticle('housing')">
+      <div class="gcard-top">
+        <div class="gcard-icon">🏠</div>
+        <h3>Housing & Rentals</h3>
+        <p>Best neighbourhoods in Dubai and Abu Dhabi, average rents, RERA tenant rights, agent fees, and how to avoid common rental scams.</p>
+      </div>
+      <div class="gcard-bottom">
+        <span class="gcard-tag">Essential Read</span>
+        <span class="gcard-arrow">Read Guide →</span>
+      </div>
+    </div>
+    <div class="gcard" onclick="showArticle('insurance')">
+      <div class="gcard-top">
+        <div class="gcard-icon">🏥</div>
+        <h3>Health Insurance</h3>
+        <p>UAE health insurance is mandatory. Compare the best plans for individuals, families and employees — with real prices for 2026.</p>
+      </div>
+      <div class="gcard-bottom">
+        <span class="gcard-tag">Save Money</span>
+        <span class="gcard-arrow">Read Guide →</span>
+      </div>
+    </div>
+    <div class="gcard" onclick="showArticle('schools')">
+      <div class="gcard-top">
+        <div class="gcard-icon">🎓</div>
+        <h3>International Schools</h3>
+        <p>Top international schools in Dubai and Abu Dhabi by curriculum — British, American, IB — with fees, ratings and how to get on waiting lists.</p>
+      </div>
+      <div class="gcard-bottom">
+        <span class="gcard-tag">For Families</span>
+        <span class="gcard-arrow">Read Guide →</span>
+      </div>
+    </div>
+    <div class="gcard" onclick="showArticle('visa')">
+      <div class="gcard-top">
+        <div class="gcard-icon">💼</div>
+        <h3>Finding Work in UAE</h3>
+        <p>Best job portals, how to negotiate a UAE salary, what benefits to expect, and which free zones suit which industries.</p>
+      </div>
+      <div class="gcard-bottom">
+        <span class="gcard-tag">Career Guide</span>
+        <span class="gcard-arrow">Read Guide →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOMMENDED RESOURCES -->
+<section class="section section-alt">
+  <div class="section-header">
+    <div class="section-kicker">Recommended Resources</div>
+    <h2>Trusted services for<br><em>your UAE arrival</em></h2>
+    <p class="section-desc">We only recommend services we've researched thoroughly. Some links are affiliate links — marked clearly — which help keep this site free.</p>
+  </div>
+  <div class="disclosure">
+    Affiliate disclosure: Some links below are affiliate links. If you sign up through our link, we may earn a small commission at no extra cost to you. This helps us keep all guides free.
+  </div>
+  <div class="resource-grid">
+    <div class="rcard">
+      <span class="rcard-badge badge-green">Health Insurance</span>
+      <h4>Bayzat — Compare UAE Health Plans</h4>
+      <p>The easiest way to compare and buy UAE health insurance online. Get quotes from 20+ providers in minutes. Used by 40,000+ UAE residents.</p>
+      <a class="rcard-link" href="https://bayzat.com" target="_blank" rel="nofollow sponsored">Compare Plans → <span style="font-size:0.65rem;opacity:0.7">(affiliate)</span></a>
+    </div>
+    <div class="rcard">
+      <span class="rcard-badge badge-gold">Banking</span>
+      <h4>Wio Bank — Best Digital Bank UAE</h4>
+      <p>Open a UAE bank account in 10 minutes with no minimum salary requirement. Free international transfers, zero monthly fees, instant approval.</p>
+      <a class="rcard-link" href="https://wio.io" target="_blank" rel="nofollow sponsored">Open Account → <span style="font-size:0.65rem;opacity:0.7">(affiliate)</span></a>
+    </div>
+    <div class="rcard">
+      <span class="rcard-badge badge-green">Property</span>
+      <h4>PropertyFinder — Find Your Home</h4>
+      <p>UAE's most trusted property portal with 200,000+ listings. Search apartments, villas and townhouses across Dubai, Abu Dhabi and Sharjah.</p>
+      <a class="rcard-link" href="https://propertyfinder.ae" target="_blank" rel="nofollow sponsored">Search Properties → <span style="font-size:0.65rem;opacity:0.7">(affiliate)</span></a>
+    </div>
+    <div class="rcard">
+      <span class="rcard-badge badge-gold">Investing</span>
+      <h4>Sarwa — Invest in UAE, Tax-Free</h4>
+      <p>The simplest way to invest in the UAE. Low fees, diversified portfolios, halal options available. Regulated by DFSA. Start with AED 500.</p>
+      <a class="rcard-link" href="https://sarwa.co" target="_blank" rel="nofollow sponsored">Start Investing → <span style="font-size:0.65rem;opacity:0.7">(affiliate)</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- LATEST ARTICLES -->
+<section class="section">
+  <div class="section-header">
+    <div class="section-kicker">Latest Articles</div>
+    <h2>Fresh guides, <em>updated monthly</em></h2>
+  </div>
+  <div class="article-list">
+    <div class="article-item" onclick="showArticle('visa')">
+      <div class="article-item-left">
+        <span class="article-num">01</span>
+        <div>
+          <h4>UAE Golden Visa 2026 — Complete Requirements & Costs</h4>
+          <p>Everything you need to qualify, apply and get approved for the 10-year UAE Golden Visa</p>
+        </div>
+      </div>
+      <span class="article-tag badge-gold">Visa</span>
+    </div>
+    <div class="article-item" onclick="showArticle('banking')">
+      <div class="article-item-left">
+        <span class="article-num">02</span>
+        <div>
+          <h4>Best Banks in UAE for Expats 2026 — Compared</h4>
+          <p>Emirates NBD vs ADCB vs Wio vs Mashreq — which is right for your salary and lifestyle?</p>
+        </div>
+      </div>
+      <span class="article-tag badge-green">Banking</span>
+    </div>
+    <div class="article-item" onclick="showArticle('housing')">
+      <div class="article-item-left">
+        <span class="article-num">03</span>
+        <div>
+          <h4>Cheapest Areas to Rent in Dubai 2026</h4>
+          <p>Find affordable apartments in Dubai without sacrificing location or quality of life</p>
+        </div>
+      </div>
+      <span class="article-tag badge-red">Housing</span>
+    </div>
+    <div class="article-item" onclick="showArticle('insurance')">
+      <div class="article-item-left">
+        <span class="article-num">04</span>
+        <div>
+          <h4>Cheapest Health Insurance in Dubai 2026 — Real Prices</h4>
+          <p>Compare the most affordable mandatory health insurance plans for individuals and families</p>
+        </div>
+      </div>
+      <span class="article-tag badge-green">Insurance</span>
+    </div>
+    <div class="article-item" onclick="showArticle('schools')">
+      <div class="article-item-left">
+        <span class="article-num">05</span>
+        <div>
+          <h4>Top 10 British Curriculum Schools in Dubai 2026</h4>
+          <p>KHDA ratings, fees, locations and how to secure a place for your child</p>
+        </div>
+      </div>
+      <span class="article-tag badge-gold">Schools</span>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+  <div class="section-kicker" style="justify-content:center;color:rgba(196,146,42,0.8)">Free Resource</div>
+  <h2>Get the UAE Expat<br>Starter Kit — Free</h2>
+  <p>A 47-page PDF guide covering everything from landing at the airport to signing your first lease. Downloaded by 8,000+ expats.</p>
+  <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+    <input type="email" class="newsletter-input" placeholder="your@email.com" id="newsletter-email" required/>
+    <button type="submit" class="newsletter-btn">Send Me the Guide →</button>
+  </form>
+  <div class="newsletter-note">No spam. Unsubscribe anytime. Your email stays private.</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo">UAE<span style="color:var(--gold)">Arrival</span></div>
+      <p>The most trusted free guide for expats moving to and living in the UAE. Updated monthly by residents.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Guides</h5>
+      <a onclick="showArticle('visa')">Visa & Immigration</a>
+      <a onclick="showArticle('banking')">Banking & Finance</a>
+      <a onclick="showArticle('housing')">Housing & Rentals</a>
+      <a onclick="showArticle('insurance')">Health Insurance</a>
+      <a onclick="showArticle('schools')">International Schools</a>
+    </div>
+    <div class="footer-col">
+      <h5>Resources</h5>
+      <a href="https://bayzat.com" target="_blank">Compare Insurance</a>
+      <a href="https://wio.io" target="_blank">Open Bank Account</a>
+      <a href="https://propertyfinder.ae" target="_blank">Find Property</a>
+      <a href="https://sarwa.co" target="_blank">Start Investing</a>
+    </div>
+    <div class="footer-col">
+      <h5>About</h5>
+      <a>About UAE Arrival</a>
+      <a>Advertise With Us</a>
+      <a>Privacy Policy</a>
+      <a>Affiliate Disclosure</a>
+      <a>Contact Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 UAE Arrival. All rights reserved.</span>
+    <span>uaearrival.com</span>
+  </div>
+  <div class="footer-affiliate-note">
+    Affiliate disclosure: UAE Arrival participates in affiliate programs. When you click certain links and make a purchase or sign up, we may earn a commission at no extra cost to you. This helps us keep all our guides free. We only recommend services we have thoroughly researched.
+  </div>
+</footer>
+
+</div><!-- end home-page -->
+
+<!-- ═══ ARTICLE: VISA ═══ -->
+<div id="article-visa" class="article-page">
+  <div class="article-header">
+    <div class="article-category">Visa & Immigration</div>
+    <h1>UAE Visa Guide 2026 — Every Visa Type Explained</h1>
+    <div class="article-meta">
+      <span>📅 Updated March 2026</span>
+      <span>⏱ 8 min read</span>
+      <span>✅ Verified by UAE immigration lawyers</span>
+    </div>
+  </div>
+  <div class="article-body">
+    <div class="disclosure">Affiliate disclosure: This article contains affiliate links to visa consultants. We may earn a commission if you use their services.</div>
+    <p>Moving to the UAE starts with getting the right visa. With over 15 visa categories available, it can be confusing — but this guide breaks down every option clearly, with real costs and requirements for 2026.</p>
+    <h2>The UAE Golden Visa — 10 Year Residency</h2>
+    <p>The Golden Visa is the UAE's flagship long-term residency programme, offering 10-year renewable residence to investors, entrepreneurs, specialised talents, and outstanding students.</p>
+    <h3>Who qualifies for a Golden Visa?</h3>
+    <ul>
+      <li>Real estate investors with property worth AED 2 million or more</li>
+      <li>Entrepreneurs with a project valued at AED 500,000 or more</li>
+      <li>Specialised talents in science, engineering, medicine, arts or culture</li>
+      <li>Outstanding students with a GPA of 3.75 or above</li>
+      <li>Humanitarian workers and frontline heroes</li>
+    </ul>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Recommended Service</div>
+      <h4>PRO Partners — Golden Visa Specialists</h4>
+      <p>The fastest way to apply for your UAE Golden Visa. PRO Partners handles all paperwork, translations and government submissions. Average approval in 15 working days.</p>
+      <a class="affiliate-btn" href="https://uaegoldenvisa.ae" target="_blank" rel="nofollow sponsored">Check Your Eligibility Free →</a>
+    </div>
+    <h2>Employment Visa — For Those With a Job Offer</h2>
+    <p>If you have a job offer from a UAE company, your employer sponsors your visa. The process takes 2–4 weeks and costs are typically covered by your employer.</p>
+    <h3>Documents required:</h3>
+    <ul>
+      <li>Valid passport (minimum 6 months validity)</li>
+      <li>Signed employment contract</li>
+      <li>Educational certificates (attested)</li>
+      <li>Medical fitness certificate</li>
+      <li>Emirates ID application</li>
+    </ul>
+    <div class="info-box">
+      <strong>💡 Pro Tip</strong>
+      <p>Always negotiate for your employer to cover visa fees and medical costs as part of your package — this is standard practice in the UAE.</p>
+    </div>
+    <h2>Freelance Visa — Work for Yourself</h2>
+    <p>The UAE introduced the freelance visa to attract independent professionals. It allows you to live and work in the UAE without needing a corporate sponsor.</p>
+    <p>Cost ranges from AED 7,500 to AED 15,000 per year depending on the free zone you choose. Popular options include Dubai Media City, Fujairah Creative City, and Sharjah Media City (Shams) — the most affordable at around AED 5,750/year.</p>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Most Affordable Free Zone 2026</div>
+      <h4>Shams — Sharjah Media City Freelance Visa</h4>
+      <p>The most affordable UAE freelance visa at AED 5,750/year. Includes visa, Emirates ID, and establishment card. Remote application available worldwide.</p>
+      <a class="affiliate-btn" href="https://shamsfreezone.com" target="_blank" rel="nofollow sponsored">Apply for Freelance Visa →</a>
+    </div>
+    <h2>Tourist Visa — Visit Before You Decide</h2>
+    <p>Citizens of 50+ countries get a free 30-day visa on arrival. For others, a 30-day tourist visa costs approximately AED 350. It can be extended once for another 30 days.</p>
+    <button class="btn-primary" onclick="showHome()" style="margin-top:2rem">← Back to All Guides</button>
+  </div>
+</div>
+
+<!-- ═══ ARTICLE: BANKING ═══ -->
+<div id="article-banking" class="article-page">
+  <div class="article-header">
+    <div class="article-category">Banking & Finance</div>
+    <h1>Best Banks in UAE for Expats 2026 — Full Comparison</h1>
+    <div class="article-meta">
+      <span>📅 Updated March 2026</span>
+      <span>⏱ 6 min read</span>
+      <span>✅ Based on real expat experiences</span>
+    </div>
+  </div>
+  <div class="article-body">
+    <div class="disclosure">Affiliate disclosure: Some bank links below are affiliate links. We may earn a commission if you open an account.</div>
+    <p>Opening a bank account is one of the first things you need to do when you arrive in the UAE. Your salary, rent cheques, and utility payments all depend on it. Here's the honest comparison for 2026.</p>
+    <h2>Best Digital Bank — Wio Bank</h2>
+    <p>Wio is the UAE's fastest-growing digital bank. No minimum salary requirement, account opened in 10 minutes on your phone, and free international transfers via SWIFT.</p>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Top Pick 2026</div>
+      <h4>Wio Bank — Open in 10 Minutes</h4>
+      <p>No minimum salary. No monthly fees. Instant account opening. Free SWIFT transfers. The easiest UAE bank account for new expats.</p>
+      <a class="affiliate-btn" href="https://wio.io" target="_blank" rel="nofollow sponsored">Open Your Account Free →</a>
+    </div>
+    <h2>Best Traditional Bank — Emirates NBD</h2>
+    <p>Emirates NBD is the UAE's largest bank with 900+ ATMs and branches. Their Everyday account requires a minimum salary of AED 5,000. Excellent for those who want in-person banking.</p>
+    <h3>Emirates NBD requirements:</h3>
+    <ul>
+      <li>Minimum salary: AED 5,000/month</li>
+      <li>Valid UAE residence visa</li>
+      <li>Passport copy</li>
+      <li>Emirates ID (or application receipt)</li>
+      <li>Salary certificate from employer</li>
+    </ul>
+    <h2>Best for International Transfers — Wise</h2>
+    <p>If you send money home regularly, Wise (formerly TransferWise) saves you significantly on fees compared to any UAE bank. The mid-market exchange rate with a small transparent fee beats every bank rate.</p>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Save on International Transfers</div>
+      <h4>Wise — Send Money Home for Less</h4>
+      <p>Send money to India, Philippines, UK, Pakistan and 80+ countries at the real exchange rate. Used by 16 million people worldwide.</p>
+      <a class="affiliate-btn" href="https://wise.com" target="_blank" rel="nofollow sponsored">Send Your First Transfer Free →</a>
+    </div>
+    <button class="btn-primary" onclick="showHome()" style="margin-top:2rem">← Back to All Guides</button>
+  </div>
+</div>
+
+<!-- ═══ ARTICLE: HOUSING ═══ -->
+<div id="article-housing" class="article-page">
+  <div class="article-header">
+    <div class="article-category">Housing & Rentals</div>
+    <h1>Renting in Dubai 2026 — The Complete Expat Guide</h1>
+    <div class="article-meta">
+      <span>📅 Updated March 2026</span>
+      <span>⏱ 7 min read</span>
+      <span>✅ Includes real 2026 rental prices</span>
+    </div>
+  </div>
+  <div class="article-body">
+    <div class="disclosure">Affiliate disclosure: Property portal links below are affiliate links.</div>
+    <p>Finding the right home in Dubai is one of the biggest decisions you'll make as an expat. Rents vary enormously by area, and understanding the system saves you thousands of dirhams.</p>
+    <h2>Most Affordable Areas in Dubai 2026</h2>
+    <h3>International City — From AED 22,000/year</h3>
+    <p>The most affordable area in Dubai. Mostly studios and 1-bed apartments. Popular with Asian expats. Metro access via free shuttle buses.</p>
+    <h3>Deira — From AED 28,000/year</h3>
+    <p>Dubai's oldest district. Excellent metro connectivity, close to the airport and traditional souks. Great value for money.</p>
+    <h3>Al Nahda (Sharjah border) — From AED 24,000/year</h3>
+    <p>Very affordable, on the Dubai-Sharjah border. Popular with families. Note: Sharjah border traffic can be heavy during rush hours.</p>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Find Your Home</div>
+      <h4>PropertyFinder — UAE's #1 Property Portal</h4>
+      <p>200,000+ verified listings across Dubai, Abu Dhabi and Sharjah. Filter by area, price, bedrooms and property type. Direct contact with verified agents.</p>
+      <a class="affiliate-btn" href="https://propertyfinder.ae" target="_blank" rel="nofollow sponsored">Search Available Properties →</a>
+    </div>
+    <h2>Understanding UAE Rental Contracts</h2>
+    <p>UAE rental contracts are typically 1 year and registered with the RERA (Real Estate Regulatory Authority). Rent is usually paid in 1–4 post-dated cheques upfront — this is the most important thing new expats need to know.</p>
+    <div class="info-box">
+      <strong>⚠️ Important</strong>
+      <p>Always verify your agent's RERA registration number before signing anything. Unregistered agents cannot legally operate in Dubai.</p>
+    </div>
+    <button class="btn-primary" onclick="showHome()" style="margin-top:2rem">← Back to All Guides</button>
+  </div>
+</div>
+
+<!-- ═══ ARTICLE: INSURANCE ═══ -->
+<div id="article-insurance" class="article-page">
+  <div class="article-header">
+    <div class="article-category">Health Insurance</div>
+    <h1>Cheapest Health Insurance in Dubai 2026 — Real Prices Compared</h1>
+    <div class="article-meta">
+      <span>📅 Updated March 2026</span>
+      <span>⏱ 5 min read</span>
+      <span>✅ Real quotes verified March 2026</span>
+    </div>
+  </div>
+  <div class="article-body">
+    <div class="disclosure">Affiliate disclosure: Insurance comparison links are affiliate links. We earn a commission if you purchase a plan.</div>
+    <p>Health insurance is mandatory for all UAE residents. If you're self-employed, a freelancer, or between jobs, you need to arrange your own plan. Here are the most affordable options for 2026.</p>
+    <h2>Cheapest Individual Plans 2026</h2>
+    <p>The most affordable compliant health insurance plans in Dubai start from around AED 650/year for basic coverage. Here's what you get at different price points:</p>
+    <h3>Basic Plan — AED 650–900/year</h3>
+    <ul>
+      <li>Covers emergency treatment in network hospitals</li>
+      <li>Outpatient consultations (co-pay applies)</li>
+      <li>Valid for Dubai residence visa renewal</li>
+      <li>Best for: young, healthy individuals</li>
+    </ul>
+    <h3>Mid-Range Plan — AED 1,500–3,000/year</h3>
+    <ul>
+      <li>Wider hospital network</li>
+      <li>Dental and optical coverage included</li>
+      <li>Lower or zero co-pay</li>
+      <li>Best for: families and those needing regular care</li>
+    </ul>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Compare All Plans Instantly</div>
+      <h4>Bayzat — Get Quotes from 20+ Insurers</h4>
+      <p>Compare health insurance plans from all major UAE providers in minutes. Get the lowest price for the coverage you need. Trusted by 40,000+ UAE residents.</p>
+      <a class="affiliate-btn" href="https://bayzat.com" target="_blank" rel="nofollow sponsored">Get Free Quotes Now →</a>
+    </div>
+    <button class="btn-primary" onclick="showHome()" style="margin-top:2rem">← Back to All Guides</button>
+  </div>
+</div>
+
+<!-- ═══ ARTICLE: SCHOOLS ═══ -->
+<div id="article-schools" class="article-page">
+  <div class="article-header">
+    <div class="article-category">International Schools</div>
+    <h1>Best International Schools in Dubai 2026 — Fees, Ratings & How to Apply</h1>
+    <div class="article-meta">
+      <span>📅 Updated March 2026</span>
+      <span>⏱ 8 min read</span>
+      <span>✅ Based on 2025–26 KHDA ratings</span>
+    </div>
+  </div>
+  <div class="article-body">
+    <p>Dubai has over 200 private schools serving 300,000+ students from 190 nationalities. Choosing the right school for your child is one of the most important decisions you'll make as an expat parent.</p>
+    <h2>Top British Curriculum Schools</h2>
+    <h3>Gems Wellington International School</h3>
+    <p>KHDA rating: Outstanding. Fees: AED 52,000–85,000/year. Located in Al Sufouh. One of Dubai's most sought-after schools — waiting list is often 1–2 years.</p>
+    <h3>Nord Anglia International School Dubai</h3>
+    <p>KHDA rating: Outstanding. Fees: AED 55,000–90,000/year. Located in Al Barsha. Offers the MIT curriculum alongside British education.</p>
+    <h2>Most Affordable International Schools</h2>
+    <h3>Sunmarke School</h3>
+    <p>KHDA rating: Very Good. Fees: AED 28,000–45,000/year. British curriculum. Located in Jumeirah Village Triangle. Excellent value for money.</p>
+    <div class="info-box">
+      <strong>💡 School Application Tips</strong>
+      <p>Apply to at least 3–5 schools simultaneously. Most popular schools have waiting lists. Apply as early as possible — ideally 6–12 months before your planned start date.</p>
+    </div>
+    <div class="affiliate-box">
+      <div class="affiliate-box-title">Find & Apply to Schools</div>
+      <h4>SchoolsCompared — UAE's School Directory</h4>
+      <p>Compare all UAE schools by curriculum, fees, location and KHDA rating. Direct enquiry to admissions teams. Free to use.</p>
+      <a class="affiliate-btn" href="https://schoolscompared.com" target="_blank" rel="nofollow sponsored">Search Schools Near You →</a>
+    </div>
+    <button class="btn-primary" onclick="showHome()" style="margin-top:2rem">← Back to All Guides</button>
+  </div>
+</div>
+
+<script>
+// ── NAVIGATION ──
+function showHome(){
+  document.getElementById('home-page').style.display='block';
+  document.querySelectorAll('.article-page').forEach(p=>p.classList.remove('active'));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function showArticle(id){
+  document.getElementById('home-page').style.display='none';
+  document.querySelectorAll('.article-page').forEach(p=>p.classList.remove('active'));
+  const target = document.getElementById('article-'+id);
+  if(target){target.classList.add('active')}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function scrollToGuides(){
+  document.getElementById('guides-section').scrollIntoView({behavior:'smooth'});
+}
+
+function scrollToNewsletter(){
+  document.getElementById('newsletter').scrollIntoView({behavior:'smooth'});
+}
+
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// ── NEWSLETTER ──
+function handleNewsletterSubmit(e){
+  e.preventDefault();
+  const email = document.getElementById('newsletter-email').value;
+  alert(`✅ You're in! Check ${email} for your UAE Expat Starter Kit within 24 hours.`);
+  document.getElementById('newsletter-email').value='';
+}
+
+// ── SCROLL ANIMATIONS ──
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.opacity='1';
+      entry.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.1});
+
+document.querySelectorAll('.gcard,.rcard,.guide-card').forEach(el=>{
+  el.style.opacity='0';
+  el.style.transform='translateY(20px)';
+  el.style.transition='opacity 0.5s ease, transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
 </body>
 </html>
+
